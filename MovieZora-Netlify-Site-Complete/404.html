@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 Page Not Found | MovieZora</title>
+  <meta name="description" content="The movie, TV show, or review page you are looking for on MovieZora could not be found. Explore trending titles or search our catalog.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="stylesheet" href="/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    body {
+      background-color: #0B0B0E;
+      color: #E5E5E5;
+      font-family: 'Outfit', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      text-align: center;
+      padding: 20px;
+    }
+    .error-box {
+      max-width: 600px;
+      background: #14141A;
+      border: 1px solid #282832;
+      border-radius: 16px;
+      padding: 50px 30px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    }
+    .error-code {
+      font-size: 80px;
+      font-weight: 800;
+      color: #E50914;
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+    .error-title {
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 15px;
+    }
+    .error-desc {
+      color: #9CA3AF;
+      font-size: 16px;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+    .btn-home {
+      display: inline-block;
+      background: #E50914;
+      color: #fff;
+      padding: 14px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: background 0.2s;
+    }
+    .btn-home:hover {
+      background: #B80710;
+    }
+    .error-links {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    .error-link {
+      color: #9CA3AF;
+      text-decoration: none;
+      font-size: 14px;
+      border: 1px solid #282832;
+      padding: 8px 16px;
+      border-radius: 20px;
+      transition: all 0.2s;
+    }
+    .error-link:hover {
+      color: #fff;
+      border-color: #E50914;
+    }
+  </style>
+</head>
+<body>
+  <div class="error-box">
+    <div class="error-code">404</div>
+    <h1 class="error-title">Title Not Found</h1>
+    <p class="error-desc">We couldn't find the movie, TV show, or page you were looking for on MovieZora. It may have been moved or removed.</p>
+    <a href="/index.html" class="btn-home"><i class="fas fa-home"></i> Back to MovieZora Home</a>
+    <div class="error-links">
+      <a href="/index.html#movies" class="error-link">Movies</a>
+      <a href="/index.html#tv" class="error-link">TV Shows</a>
+      <a href="/index.html#trending" class="error-link">Trending</a>
+      <a href="/index.html#reviews" class="error-link">Reviews</a>
+      <a href="/index.html#genres" class="error-link">Genres</a>
+    </div>
+  </div>
+</body>
+</html>

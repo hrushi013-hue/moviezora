@@ -1,0 +1,23 @@
+# ===================================================================
+# ROBOTS.TXT — MOVIEZORA SEO CRAWL CONFIGURATION
+# ===================================================================
+User-agent: *
+Allow: /
+Allow: /movies/
+Allow: /tv-shows/
+Allow: /trending/
+Allow: /popular/
+Allow: /upcoming/
+Allow: /reviews/
+Allow: /trailers/
+Allow: /genres/
+Allow: /about/
+Allow: /privacy-policy/
+Allow: /terms/
+Allow: /dmca/
+
+# Prevent crawling of search parameter loops
+Disallow: /*?q=
+Disallow: /*&q=
+
+Sitemap: https://moviezora.netlify.app/sitemap.xml
